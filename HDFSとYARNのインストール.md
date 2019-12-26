@@ -21,6 +21,13 @@ $ sudo yum install hadoop-hdfs-namenode
 Installed:  
   hadoop-hdfs-namenode.x86_64 0:3.0.0+cdh6.3.2-1605554.el7  
 
+$ sudo yum install hadoop-yarn-resourcemanager  
+
+Installed:  
+  hadoop-yarn-resourcemanager.x86_64 0:3.0.0+cdh6.3.2-1605554.el7  
+
+5.ワーカノードの
+
 3. cloudera-managerのインストール  
 $ sudo yum install cloudera-manager-daemons cloudera-manager-agent cloudera-manager-server
 
