@@ -13,7 +13,7 @@ baseurl=https://archive.cloudera.com/cdh6/6.3.2/redhat7/yum/
 gpgkey = https://archive.cloudera.com/cdh6/6.3.2/redhat7/yum/RPM-GPG-KEY-cloudera  
 gpgcheck = 1  
 
-3. cloudera-managerのインストール　　
+3. cloudera-managerのインストール  
 $ sudo yum install cloudera-manager-daemons cloudera-manager-agent cloudera-manager-server
 
 * cloudera-manager-agent.x86_64 0:6.3.1-1466458.el7
