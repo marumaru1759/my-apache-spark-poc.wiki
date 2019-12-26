@@ -7,6 +7,6 @@ $ sudo rpm --import https://archive.cloudera.com/cm6/6.3.0/redhat7/yum/RPM-GPG-K
 2. CDHのインストール  
 $ sudo yum install cloudera-manager-daemons cloudera-manager-agent cloudera-manager-server
 
-*cloudera-manager-agent.x86_64 0:6.3.1-1466458.el7
-*cloudera-manager-daemons.x86_64 0:6.3.1-1466458.el7     
-*cloudera-manager-server.x86_64 0:6.3.1-1466458.el7
+* cloudera-manager-agent.x86_64 0:6.3.1-1466458.el7
+* cloudera-manager-daemons.x86_64 0:6.3.1-1466458.el7     
+* cloudera-manager-server.x86_64 0:6.3.1-1466458.el7
