@@ -13,6 +13,14 @@ baseurl=https://archive.cloudera.com/cdh6/6.3.2/redhat7/yum/
 gpgkey = https://archive.cloudera.com/cdh6/6.3.2/redhat7/yum/RPM-GPG-KEY-cloudera  
 gpgcheck = 1  
 
+3. リポジトリの設定を反映  
+$ sudo yum clean all  
+
+4. マスターノードの構築  
+$ sudo yum install hadoop-hdfs-namenode  
+Installed:  
+  hadoop-hdfs-namenode.x86_64 0:3.0.0+cdh6.3.2-1605554.el7  
+
 3. cloudera-managerのインストール  
 $ sudo yum install cloudera-manager-daemons cloudera-manager-agent cloudera-manager-server
 
