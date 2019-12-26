@@ -4,7 +4,7 @@ HDFSとYARNはClouderaのCDHを利用してインストールする。
 $ sudo wget https://archive.cloudera.com/cm6/6.3.1/redhat7/yum/cloudera-manager.repo -P /etc/yum.repos.d/    
 $ sudo rpm --import https://archive.cloudera.com/cm6/6.3.0/redhat7/yum/RPM-GPG-KEY-cloudera  
 
-2.CDHのインストール  
+2. CDHのインストール  
 $ sudo yum install cloudera-manager-daemons cloudera-manager-agent cloudera-manager-server
 
 Installed:
