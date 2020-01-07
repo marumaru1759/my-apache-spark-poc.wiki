@@ -3,8 +3,8 @@
 * /etc/hadoop/conf/yarn-site.xml
 * hdfsフォーマットの実施
 * datanode通信用セキュリティグループの作成
- 8020を同一セグメントから許可  
- Ping(icmp)を同一セグメントから許可
+** 8020を同一セグメントから許可  
+** Ping(icmp)を同一セグメントから許可
  
 * NameNodeの起動
  $ sudo service hadoop-hdfs-namenode start
