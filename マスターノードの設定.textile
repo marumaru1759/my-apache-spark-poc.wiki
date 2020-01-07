@@ -3,6 +3,6 @@
 * /etc/hadoop/conf/yarn-site.xml
 * hdfsフォーマットの実施
 * NameNodeの起動
-　$ sudo service hadoop-hdfs-namenode start
+ $ sudo service hadoop-hdfs-namenode start
 WARNING: HADOOP_PRIVILEGED_NFS_USER has been replaced by HDFS_NFS3_SECURE_USER. Using value of HADOOP_PRIVILEGED_NFS_USER.
 Started Hadoop namenode:                                   [  OK  ]
