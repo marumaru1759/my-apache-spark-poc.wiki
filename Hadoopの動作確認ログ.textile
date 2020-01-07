@@ -17,10 +17,7 @@ Erasure Coded Block Groups:
         Missing block groups: 0
         Low redundancy blocks with highest priority to recover: 0
         Pending deletion blocks: 0
-
--------------------------------------------------
 Live datanodes (1):
-$ sudo -u hdfs hdfs dfsadmin -report  
 Name: 172.31.77.90:9866 (ip-172-31-77-90.ec2.internal)
 Hostname: ip-172-31-77-90.ec2.internal
 Decommission Status : Normal
