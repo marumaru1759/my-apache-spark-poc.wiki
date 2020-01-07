@@ -1,3 +1,0 @@
-* /etc/hadoop/conf/core-site.xml
-* /etc/hadoop/conf/hdfs-site.xml
-* /etc/hadoop/conf/yarn-site.xml
