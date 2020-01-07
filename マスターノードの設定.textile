@@ -53,6 +53,6 @@ Last contact: Tue Jan 07 13:01:10 UTC 2020
 Last Block Report: Tue Jan 07 13:00:43 UTC 2020
 
 * $ sudo -u hdfs hdfs dfs -mkdir -p /hadoop/tmp
-* Yarnの起動
- $ sudo service hadoop-yarn-nodemanager start
-Started Hadoop nodemanager:
+* Yarn ResourceManagerの起動
+ $ sudo service hadoop-yarn-resourcemanager start
+Started Hadoop resourcemanager:                            [  OK  ]
