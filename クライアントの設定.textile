@@ -1,0 +1,2 @@
+# 環境変数の設定
+$ sudo vi /opt/spark/conf/spark-env.sh
