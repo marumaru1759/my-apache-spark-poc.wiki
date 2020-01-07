@@ -6,3 +6,8 @@
 $ sudo service hadoop-hdfs-datanode start
 WARNING: HADOOP_PRIVILEGED_NFS_USER has been replaced by HDFS_NFS3_SECURE_USER. Using value of HADOOP_PRIVILEGED_NFS_USER.
 Started Hadoop datanode (hadoop-hdfs-datanode):            [  OK  ]
+
+* $ sudo -u hdfs hdfs dfs -mkdir -p /hadoop/tmp
+* Yarnの起動
+ $ sudo service hadoop-yarn-nodemanager start
+Started Hadoop nodemanager:
