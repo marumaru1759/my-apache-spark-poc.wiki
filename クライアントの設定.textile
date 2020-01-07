@@ -1,2 +1,6 @@
 # 環境変数の設定
 $ sudo vi /opt/spark/conf/spark-env.sh
+# 設定ファイルの編集
+* /etc/hadoop/conf/core-site.xml
+* /etc/hadoop/conf/hdfs-site.xml
+* /etc/hadoop/conf/yarn-site.xml
