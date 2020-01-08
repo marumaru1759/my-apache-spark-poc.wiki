@@ -1,6 +1,9 @@
-* /etc/hadoop/conf/core-site.xml
-* /etc/hadoop/conf/hdfs-site.xml
-* /etc/hadoop/conf/yarn-site.xml
+* /etc/hostsの編集
+spark-masterの名前解決を実施
+* hadoop及びyarnの設定ファイルの編集
+** /etc/hadoop/conf/core-site.xml
+** /etc/hadoop/conf/hdfs-site.xml
+** /etc/hadoop/conf/yarn-site.xml
 * hdfsフォーマットの実施
 * datanode通信用セキュリティグループの作成
 ** 8020(hdfs用)を同一セグメントから許可
