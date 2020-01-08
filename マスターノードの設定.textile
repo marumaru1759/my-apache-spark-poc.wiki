@@ -13,8 +13,7 @@ WARNING: HADOOP_PRIVILEGED_NFS_USER has been replaced by HDFS_NFS3_SECURE_USER. 
 Started Hadoop namenode:                                   [  OK  ]
 * 動作確認
  $ sudo -u hdfs hdfs dfsadmin -report
-出力例は[[hdfs動作確認]]参照
-Live datanodes (1)が表示されていればよい
+出力例は[[hdfs動作確認]]参照。Live datanodes (1)が表示されていればよい
 * $ sudo -u hdfs hdfs dfs -mkdir -p /hadoop/tmp
 * Yarn ResourceManagerの起動
  $ sudo service hadoop-yarn-resourcemanager start
