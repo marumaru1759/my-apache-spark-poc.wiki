@@ -1,21 +1,26 @@
 * /etc/hostsの編集
 spark-masterの名前解決を実施
+
 * hadoop及びyarnの設定ファイルの編集
 ** /etc/hadoop/conf/core-site.xml
 ** /etc/hadoop/conf/hdfs-site.xml
 ** /etc/hadoop/conf/yarn-site.xml
+
 * hdfsフォーマットの実施
+
 * データノードの起動　　
 $ sudo service hadoop-hdfs-datanode start
 WARNING: HADOOP_PRIVILEGED_NFS_USER has been replaced by HDFS_NFS3_SECURE_USER. Using value of HADOOP_PRIVILEGED_NFS_USER.
 Started Hadoop datanode (hadoop-hdfs-datanode):            [  OK  ]
+
 * 動作確認
  $ sudo -u hdfs hdfs dfsadmin -report
 出力例は[[hdfs動作確認]]参照。Live datanodes (1)が表示されていればよい
 
 * Yarn NodeManagerの起動
  $ sudo service hadoop-yarn-nodemanager start
-Started Hadoop nodemanager:
+Started Hadoop nodemanager:      [ OK ]
+
 * Yarnの動作確認
  $ sudo -u yarn yarn node -list -all
 2020-01-07 13:38:23,213 INFO client.RMProxy: Connecting to ResourceManager at spark-master/172.31.66.137:8032
