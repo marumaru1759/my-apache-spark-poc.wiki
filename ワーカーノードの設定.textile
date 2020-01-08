@@ -9,6 +9,9 @@ spark-masterの名前解決を実施
 $ sudo service hadoop-hdfs-datanode start
 WARNING: HADOOP_PRIVILEGED_NFS_USER has been replaced by HDFS_NFS3_SECURE_USER. Using value of HADOOP_PRIVILEGED_NFS_USER.
 Started Hadoop datanode (hadoop-hdfs-datanode):            [  OK  ]
+* 動作確認
+ $ sudo -u hdfs hdfs dfsadmin -report
+出力例は[[hdfs動作確認]]参照。Live datanodes (1)が表示されていればよい
 
 * Yarnの起動
  $ sudo service hadoop-yarn-nodemanager start
