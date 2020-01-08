@@ -13,7 +13,7 @@ Started Hadoop datanode (hadoop-hdfs-datanode):            [  OK  ]
  $ sudo -u hdfs hdfs dfsadmin -report
 出力例は[[hdfs動作確認]]参照。Live datanodes (1)が表示されていればよい
 
-* Yarnの起動
+* Yarn NodeManagerの起動
  $ sudo service hadoop-yarn-nodemanager start
 Started Hadoop nodemanager:
 * Yarnの動作確認
