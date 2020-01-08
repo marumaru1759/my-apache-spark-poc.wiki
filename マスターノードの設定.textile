@@ -21,3 +21,10 @@ Started Hadoop namenode:                                   [  OK  ]
 * Yarn ResourceManagerの起動
  $ sudo service hadoop-yarn-resourcemanager start
 Started Hadoop resourcemanager:                            [  OK  ]
+* Yarnの動作確認
+ $ sudo -u yarn yarn node -list -all
+2020-01-07 13:38:23,213 INFO client.RMProxy: Connecting to ResourceManager at spark-master/172.31.66.137:8032
+Total Nodes:2
+         Node-Id             Node-State Node-Http-Address       Number-of-Running-Containers
+ip-172-31-77-90.ec2.internal:33183              RUNNING ip-172-31-77-90.ec2.internal:8042                                  0
+ip-172-31-66-137.ec2.internal:41135             RUNNING ip-172-31-66-137.ec2.internal:8042      
